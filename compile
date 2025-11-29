@@ -1,14 +1,27 @@
+#!/bin/bash
+
 echo -------------------
 echo Compilation started.
 echo -------------------
 
-gcc -Wall                   \
-    -W                      \
-    -Wpedantic              \
+g++ -std=c++17              \
+    -Wall                   \
+    -Wno-missing-field-initializers \
+    -Wno-missing-braces     \
     -g                      \
-    src/main.c              \
-    src/dungeon.c           \
-    src/pathfinding.c       \
+    src/main.cpp            \
+    src/vector_utils.cpp    \
+    src/entity.cpp          \
+    src/item.cpp            \
+    src/animation.cpp       \
+    src/combat.cpp          \
+    src/ai.cpp              \
+    src/turn_system.cpp     \
+    src/renderer.cpp        \
+    src/game.cpp            \
+    src/dungeon.cpp         \
+    src/pathfinding.cpp     \
+    src/entity_defs.cpp     \
     -o bin/game             \
     -Idependencies/include  \
     -Ldependencies/lib      \
@@ -17,3 +30,4 @@ gcc -Wall                   \
 echo -------------------
 echo Finished compiling.
 echo -------------------
+

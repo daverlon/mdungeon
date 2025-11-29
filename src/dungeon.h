@@ -1,5 +1,7 @@
 #pragma once
 
+#include "raylib.h"
+
 enum TileType {
     TILE_INVALID, // error
     TILE_WALL, // default terrain
@@ -142,4 +144,3 @@ extern int get_room_id_at_position(int x, int y, MapData* map_data);
         .extra_corridor_chance = 3,     \
         .corridor_bend_chance = 2       \
     })
-
